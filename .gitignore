@@ -1,0 +1,43 @@
+# Скомпилированные бинарники и артефакты сборки
+/server
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Тесты и покрытие
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# Go workspace
+go.work
+go.work.sum
+
+# Зависимости (vendoring обычно не коммитим)
+/vendor/
+
+# Переменные окружения и секреты
+.env
+.env.local
+*.local
+
+# Сгенерированный PGP-ключ для карт
+keys/
+*.asc
+
+# Логи
+*.log
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
+
+# Редакторы / IDE
+.idea/
+*.swp
+*.swo
+.vscode/
